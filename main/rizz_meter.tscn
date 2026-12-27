@@ -15,7 +15,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 script = ExtResource("1_2jnt0")
+rizz_meter_value = 10
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=1576280284]
 custom_minimum_size = Vector2(40, 400)
@@ -28,8 +30,9 @@ offset_top = 160.0
 offset_right = 60.0
 offset_bottom = -160.0
 grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/background = SubResource("StyleBoxFlat_8sr63")
 theme_override_styles/fill = SubResource("StyleBoxFlat_s77ny")
 step = 1.0
-value = 81.15
+rounded = true
 fill_mode = 3

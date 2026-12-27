@@ -2,17 +2,20 @@ extends Control
 class_name RizzMeter
 
 @onready var progress_bar: ProgressBar = $ProgressBar
+@export var rizz_meter_value: int
 
 func _ready() -> void:
-	pass
+	progress_bar.value = rizz_meter_value
 
 func showRizzMeterValue():
-	return progress_bar.value
+	return rizz_meter_value
 
 func increaseRizzMeter(value):
-	progress_bar.value += value
-	return progress_bar.value
+	rizz_meter_value += value
+	progress_bar.value = rizz_meter_value
+	return rizz_meter_value
 	
 func decreaseRizzMeter(value):
 	progress_bar.value -= value
-	return progress_bar.value
+	rizz_meter_value = rizz_meter_value
+	return rizz_meter_value

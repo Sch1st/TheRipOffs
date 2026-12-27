@@ -2,10 +2,23 @@
 
 [ext_resource type="Script" uid="uid://bd4omkvlhs50p" path="res://modes/poem/control.gd" id="1_1rfcp"]
 [ext_resource type="Script" uid="uid://difpbdwyvcwsg" path="res://modes/poem/poem.gd" id="2_1rfcp"]
+[ext_resource type="PackedScene" uid="uid://bch1gtn5o0fi3" path="res://main/rizz_meter.tscn" id="3_8aruk"]
 
 [sub_resource type="Resource" id="Resource_cosoo"]
 script = ExtResource("2_1rfcp")
 metadata/_custom_type_script = "uid://difpbdwyvcwsg"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4i4hg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8aruk"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcsjs"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1rfcp"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [node name="Control" type="Control" unique_id=899705318]
 layout_mode = 3
@@ -16,7 +29,9 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_1rfcp")
 poem = SubResource("Resource_cosoo")
-character = 2
+
+[node name="RizzMeter" parent="." unique_id=1480925075 instance=ExtResource("3_8aruk")]
+layout_mode = 1
 
 [node name="Panel" type="Panel" parent="." unique_id=2076510676]
 layout_mode = 0
@@ -24,6 +39,7 @@ offset_left = 819.99976
 offset_top = 40.0
 offset_right = 1239.9998
 offset_bottom = 680.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4i4hg")
 
 [node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=669228628]
 custom_minimum_size = Vector2(400, 0)
@@ -49,82 +65,155 @@ columns = 2
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button2" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1995629448]
+[node name="Button2" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1348784408]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button3" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=367516611]
+[node name="Button3" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=791021850]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button4" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1860973733]
+[node name="Button4" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=2042423242]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button5" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1198037158]
+[node name="Button5" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1122533943]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button6" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1396229151]
+[node name="Button6" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=205198073]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button7" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1754979753]
+[node name="Button7" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1251840377]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button8" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1989593111]
+[node name="Button8" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=532750526]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button9" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1462190505]
+[node name="Button9" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1766918201]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button10" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=55291407]
+[node name="Button10" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1981933331]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button11" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1725628730]
+[node name="Button11" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=840910587]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
 
-[node name="Button12" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=871153758]
+[node name="Button12" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1234150249]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
+
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button2" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button3" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button4" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button5" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button6" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button7" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button8" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button9" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button10" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button11" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button12" to="." method="_on_button_pressed" flags=18]

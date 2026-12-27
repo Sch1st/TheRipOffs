@@ -18,10 +18,8 @@ var ibarra_clara_words: Array[String] = ["SanDiego", "Europe", "Azotea", "Locket
 enum CHARACTER {RIZAL, BONIFACIO, MELCHORA, SILANG, LAPU_LAPU, IBARRA_CLARA}
 
 func _ready() -> void:
-	var words = get_character_words(CHARACTER.RIZAL)
-	print(get_poem_random_words(words))
-	
-	
+	pass
+
 	
 func get_character_words(character: CHARACTER) -> Array[String]:
 	var character_words: Array[String]
@@ -57,5 +55,5 @@ func get_poem_random_words(character_words: Array[String], word_count: int = 12)
 func check_if_fluff_word(word: String)-> bool:
 	if word in fluff_words:
 		return true
-	else:
+	else: 
 		return false
