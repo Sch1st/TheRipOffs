@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="TheRipOffs"
+config/name="TheRipOffsasas"
 run/main_scene="uid://ddcagw04dqjyx"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"

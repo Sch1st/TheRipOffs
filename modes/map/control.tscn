@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://fmdq8e75pbic" path="res://modes/map/control.gd" id="1_p0gdg"]
 [ext_resource type="Texture2D" uid="uid://mctt5odda03s" path="res://modes/map/images/rizal.jpg" id="2_ft1d8"]
 [ext_resource type="Texture2D" uid="uid://hj1igxu6o3k0" path="res://modes/map/images/lapu_lapu.jpg" id="3_dtwqn"]
+[ext_resource type="Script" uid="uid://im8ddpt1gtmk" path="res://modes/map/texture_rect.gd" id="3_ft1d8"]
 [ext_resource type="Texture2D" uid="uid://xgem2iveo80m" path="res://modes/map/images/gabriela.jpg" id="4_vshtj"]
 [ext_resource type="Texture2D" uid="uid://c1l1gpirua7eu" path="res://modes/map/images/melchora aquino.jpg" id="5_uppx7"]
 [ext_resource type="Texture2D" uid="uid://bsvr3ydlejycg" path="res://modes/map/images/bonifacio.jpg" id="6_0q73u"]
@@ -26,6 +27,52 @@ offset_right = 322.0
 offset_bottom = 328.0
 texture = ExtResource("2_ft1d8")
 expand_mode = 2
+script = ExtResource("3_ft1d8")
+
+[node name="Panel" type="Panel" parent="TextureRect" unique_id=902137333]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 101.0
+offset_top = -129.0
+offset_right = 261.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="TextureRect/Panel" unique_id=2128602382]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/Panel/MarginContainer" unique_id=321771314]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Button" type="Button" parent="TextureRect/Panel/MarginContainer/VBoxContainer" unique_id=167716280]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Visual Novel"
+
+[node name="Button2" type="Button" parent="TextureRect/Panel/MarginContainer/VBoxContainer" unique_id=270587934]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Vampire Surviors"
+
+[node name="Button3" type="Button" parent="TextureRect/Panel/MarginContainer/VBoxContainer" unique_id=1560037142]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Poem
+"
 
 [node name="Button" type="Button" parent="TextureRect" unique_id=1849488572]
 modulate = Color(1, 1, 1, 0)
@@ -107,3 +154,5 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[connection signal="pressed" from="TextureRect/Button" to="TextureRect" method="_on_button_pressed"]

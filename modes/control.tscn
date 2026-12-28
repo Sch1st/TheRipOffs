@@ -1,0 +1,255 @@
+[gd_scene format=3 uid="uid://0r2yfi2xcu8c"]
+
+[ext_resource type="Script" uid="uid://bd4omkvlhs50p" path="res://modes/poem/control.gd" id="1_sjesx"]
+[ext_resource type="Script" uid="uid://difpbdwyvcwsg" path="res://modes/poem/poem.gd" id="2_xpw44"]
+[ext_resource type="PackedScene" uid="uid://bch1gtn5o0fi3" path="res://main/rizz_meter.tscn" id="3_anwd5"]
+[ext_resource type="PackedScene" uid="uid://b0mir2xbd4a6s" path="res://main/character.tscn" id="4_e81b1"]
+
+[sub_resource type="Resource" id="Resource_cosoo"]
+script = ExtResource("2_xpw44")
+metadata/_custom_type_script = "uid://difpbdwyvcwsg"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4i4hg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8aruk"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kcsjs"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1rfcp"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Control" type="Control" unique_id=899705318]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sjesx")
+poem = SubResource("Resource_cosoo")
+character = 2
+
+[node name="RizzMeter" parent="." unique_id=1480925075 instance=ExtResource("3_anwd5")]
+layout_mode = 1
+rizz_meter_value = 0
+
+[node name="Label" type="Label" parent="." unique_id=902407925]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+
+[node name="Character" parent="." unique_id=1114742423 instance=ExtResource("4_e81b1")]
+position = Vector2(409, 600)
+
+[node name="Panel" type="Panel" parent="." unique_id=2076510676]
+layout_mode = 0
+offset_left = 819.99976
+offset_top = 40.0
+offset_right = 1239.9998
+offset_bottom = 680.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4i4hg")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=669228628]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 0
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 460.0
+offset_bottom = 680.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1784364262]
+layout_mode = 2
+theme_override_constants/h_separation = 50
+theme_override_constants/v_separation = 50
+columns = 2
+
+[node name="Button" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=925419579]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button2" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1348784408]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button3" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=791021850]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button4" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=2042423242]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button5" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1122533943]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button6" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=205198073]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button7" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1251840377]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button8" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=532750526]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button9" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1766918201]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button10" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1981933331]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button11" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=840910587]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Button12" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1234150249]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.4627451, 0.22745098, 0.2901961, 1)
+theme_override_colors/font_hover_color = Color(0.35686275, 0.06666667, 0.14117648, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
+text = "Text"
+
+[node name="Panel2" type="Panel" parent="." unique_id=1011360111]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextEdit" type="Label" parent="Panel2" unique_id=1243723142]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 80
+text = "WOW, WHAT POEM SKILLS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button2" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button3" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button4" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button5" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button6" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button7" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button8" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button9" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button10" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button11" to="." method="_on_button_pressed" flags=18]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button12" to="." method="_on_button_pressed" flags=18]

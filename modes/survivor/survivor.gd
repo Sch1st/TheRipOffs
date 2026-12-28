@@ -1,7 +1,8 @@
 extends Node2D
 
-const Player = preload("res://player.gd")
-const Enemy = preload("res://enemy.gd")
+
+const Enemy = preload("uid://d1aa65r8ba2gt")
+const Player = preload("uid://bd7wio1eivvjr")
 
 const WORLD := Vector2(1600, 1200)
 const SURVIVE_TIME := 30.0
