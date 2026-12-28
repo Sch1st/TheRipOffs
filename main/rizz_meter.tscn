@@ -36,3 +36,4 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_s77ny")
 step = 1.0
 rounded = true
 fill_mode = 3
+show_percentage = false

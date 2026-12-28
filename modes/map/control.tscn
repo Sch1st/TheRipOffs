@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://be588h23xmgqa"]
+
+[ext_resource type="Script" uid="uid://fmdq8e75pbic" path="res://modes/map/control.gd" id="1_p0gdg"]
+[ext_resource type="Texture2D" uid="uid://mctt5odda03s" path="res://modes/map/images/rizal.jpg" id="2_ft1d8"]
+[ext_resource type="Texture2D" uid="uid://hj1igxu6o3k0" path="res://modes/map/images/lapu_lapu.jpg" id="3_dtwqn"]
+[ext_resource type="Texture2D" uid="uid://xgem2iveo80m" path="res://modes/map/images/gabriela.jpg" id="4_vshtj"]
+[ext_resource type="Texture2D" uid="uid://c1l1gpirua7eu" path="res://modes/map/images/melchora aquino.jpg" id="5_uppx7"]
+[ext_resource type="Texture2D" uid="uid://bsvr3ydlejycg" path="res://modes/map/images/bonifacio.jpg" id="6_0q73u"]
+
+[node name="Control2" type="Control" unique_id=686225638]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_p0gdg")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1887125502]
+layout_mode = 0
+offset_left = 122.0
+offset_top = 128.0
+offset_right = 322.0
+offset_bottom = 328.0
+texture = ExtResource("2_ft1d8")
+expand_mode = 2
+
+[node name="Button" type="Button" parent="TextureRect" unique_id=1849488572]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=15611981]
+layout_mode = 0
+offset_left = 317.0
+offset_top = 454.0
+offset_right = 517.0
+offset_bottom = 654.0
+texture = ExtResource("3_dtwqn")
+expand_mode = 2
+
+[node name="Button" type="Button" parent="TextureRect2" unique_id=1290286809]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1589466460]
+layout_mode = 0
+offset_left = 521.0
+offset_top = 27.0
+offset_right = 721.0
+offset_bottom = 227.0
+texture = ExtResource("4_vshtj")
+expand_mode = 2
+
+[node name="Button" type="Button" parent="TextureRect3" unique_id=745873217]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=748614620]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 448.0
+offset_right = 910.0
+offset_bottom = 648.0
+texture = ExtResource("5_uppx7")
+expand_mode = 2
+
+[node name="Button" type="Button" parent="TextureRect4" unique_id=273350831]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=1333551150]
+layout_mode = 0
+offset_left = 924.0
+offset_top = 99.0
+offset_right = 1124.0
+offset_bottom = 299.0
+texture = ExtResource("6_0q73u")
+expand_mode = 2
+
+[node name="Button" type="Button" parent="TextureRect5" unique_id=706917066]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
