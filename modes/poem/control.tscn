@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bd4omkvlhs50p" path="res://modes/poem/control.gd" id="1_1rfcp"]
 [ext_resource type="Script" uid="uid://difpbdwyvcwsg" path="res://modes/poem/poem.gd" id="2_1rfcp"]
 [ext_resource type="PackedScene" uid="uid://bch1gtn5o0fi3" path="res://main/rizz_meter.tscn" id="3_8aruk"]
+[ext_resource type="PackedScene" uid="uid://b0mir2xbd4a6s" path="res://main/character.tscn" id="4_4i4hg"]
 
 [sub_resource type="Resource" id="Resource_cosoo"]
 script = ExtResource("2_1rfcp")
@@ -29,9 +30,20 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_1rfcp")
 poem = SubResource("Resource_cosoo")
+character = 2
 
 [node name="RizzMeter" parent="." unique_id=1480925075 instance=ExtResource("3_8aruk")]
 layout_mode = 1
+rizz_meter_value = 0
+
+[node name="Label" type="Label" parent="." unique_id=902407925]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
 
 [node name="Panel" type="Panel" parent="." unique_id=2076510676]
 layout_mode = 0
@@ -204,6 +216,30 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_8aruk")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_kcsjs")
 theme_override_styles/hover = SubResource("StyleBoxFlat_1rfcp")
 text = "Text"
+
+[node name="Panel2" type="Panel" parent="." unique_id=1011360111]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextEdit" type="Label" parent="Panel2" unique_id=1243723142]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 80
+text = "WOW, WHAT POEM SKILLS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Character" parent="." unique_id=1114742423 instance=ExtResource("4_4i4hg")]
+position = Vector2(409, 600)
 
 [connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button" to="." method="_on_button_pressed" flags=18]
 [connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Button2" to="." method="_on_button_pressed" flags=18]
