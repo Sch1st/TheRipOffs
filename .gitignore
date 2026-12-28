@@ -1,6 +1,9 @@
 # Godot 4+ specific ignores
 .godot/
-/android/
+android/
+temp/
+
+test/
 
 # Exported binaries and build outputs
 *.exe
@@ -33,3 +36,20 @@ Desktop.ini
 .idea/
 *.swp
 
+main/rizz_meter.tscn
+modes/map/control.gd
+modes/map/control.gd.uid
+modes/map/control.tscn
+modes/map/images/bonifacio.jpg
+modes/map/images/bonifacio.jpg.import
+modes/map/images/gabriela.jpg
+modes/map/images/gabriela.jpg.import
+modes/map/images/lapu_lapu.jpg
+modes/map/images/lapu_lapu.jpg.import
+modes/map/images/melchora aquino.jpg
+modes/map/images/melchora aquino.jpg.import
+modes/map/images/rizal.jpg
+modes/map/images/rizal.jpg.import
+modes/poem/control.tscn
+modes/poem/poem.tscn
+project.godot

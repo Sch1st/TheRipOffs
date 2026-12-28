@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dlh7pk6yjicxp"]
+
+[ext_resource type="Script" uid="uid://d0a654uf1cckl" path="res://modes/visual_novel/ui/dialogue_box/dialogue.gd" id="1_mtp88"]
+[ext_resource type="Texture2D" uid="uid://7t204thd8y0" path="res://shared/ui/dialogue_backgroung.png" id="2_qb7q4"]
+
+[node name="Dialogue" type="Control" unique_id=212358369]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_mtp88")
+
+[node name="CharacterName" type="NinePatchRect" parent="." unique_id=971843146]
+texture_filter = 1
+layout_mode = 0
+offset_left = 17.0
+offset_top = 16.0
+offset_right = 206.0
+offset_bottom = 46.0
+texture = ExtResource("2_qb7q4")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="TextBox" type="NinePatchRect" parent="." unique_id=27233589]
+texture_filter = 1
+layout_mode = 0
+offset_left = 18.0
+offset_top = 57.0
+offset_right = 867.0
+offset_bottom = 201.0
+texture = ExtResource("2_qb7q4")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Name" type="RichTextLabel" parent="." unique_id=1924635364]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 23.0
+offset_top = 21.0
+offset_right = 197.0
+offset_bottom = 41.0
+bbcode_enabled = true
+
+[node name="Content" type="RichTextLabel" parent="." unique_id=425309631]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 32.0
+offset_top = 68.0
+offset_right = 854.0
+offset_bottom = 187.0
+theme_override_colors/default_color = Color(0.2946229, 0.16863069, 0.11282585, 1)
+bbcode_enabled = true
+
+[node name="TypeTimer" type="Timer" parent="." unique_id=1216376700]
+unique_name_in_owner = true
+wait_time = 0.05
+
+[node name="AutoTimer" type="Timer" parent="." unique_id=266082222]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="PauseTimer" type="Timer" parent="." unique_id=1960017478]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="FastForward" type="Button" parent="." unique_id=1925250186]
+layout_mode = 0
+offset_left = 729.0
+offset_top = 64.0
+offset_right = 838.0
+offset_bottom = 119.0
+toggle_mode = true
+text = "Fast Forward"
+
+[node name="Auto" type="Button" parent="." unique_id=2018305573]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 138.0
+offset_right = 859.0
+offset_bottom = 181.0
+toggle_mode = true
+text = "Auto"
+
+[connection signal="timeout" from="TypeTimer" to="." method="_on_type_timer_timeout"]
+[connection signal="timeout" from="AutoTimer" to="." method="_on_auto_timer_timeout"]
+[connection signal="timeout" from="PauseTimer" to="." method="_on_pause_timer_timeout"]
+[connection signal="toggled" from="FastForward" to="." method="_on_fast_forward_toggled"]
+[connection signal="toggled" from="Auto" to="." method="_on_auto_toggled"]
