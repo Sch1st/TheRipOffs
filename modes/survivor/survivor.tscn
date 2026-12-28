@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bug2jspeayhba"]
+
+[ext_resource type="Script" uid="uid://bas4my1ilag0n" path="res://main.gd" id="1"]
+
+[node name="Survive" type="Node2D" unique_id=706967194]
+script = ExtResource("1")
